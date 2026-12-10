@@ -101,6 +101,9 @@ ui/                        main window and theme (same look as Video Creator Pro
 
 Settings are saved in `~/.audio_editor_pro/settings.json`.
 
+Version 2.0 - Rewritten with Claude Haiku 5.5
+This is the second version of Audio Editor Pro. The whole project was rewritten with Claude Haiku 5.5, which is Anthropic's fastest model, to rebuild the program from the first version: a new queue with per-file status, intro and outro with separate or shared clips, cover art and metadata for every file, compression presets, and Windows and Linux build scripts.
+
 ## License
 
 MIT. FFmpeg and Qt remain under their own licenses.
